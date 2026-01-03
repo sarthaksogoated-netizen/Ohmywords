@@ -1,0 +1,5 @@
+{
+  "name": "Oh my words!",
+  "description": "A high-stakes 1v1 word rarity battle where players compete to find the most obscure words in the English dictionary. Features AI opponents, local pass-and-play, and minimalist animations.",
+  "requestFramePermissions": []
+}
